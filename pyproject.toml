@@ -30,9 +30,9 @@ classifiers = [
 ]
 
 [tool.poetry.group.dev.dependencies]
-mypy = ">=2.1.0"
+mypy = ">=2.4.1"
 polykit = { path = "../polykit", develop = true }
-ruff = ">=0.15.14"
+ruff = ">=0.17.3"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
